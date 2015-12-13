@@ -1,6 +1,6 @@
 # Templating
 
-Templating works on a limited basis - you create one variable representing either Group, Device, Sensor or Channel using the following syntax:
+Templating works on a limited basis - you create one or more variables representing either Group, Device, Sensor or Channel using the following syntax:
 
 **(group|device|sensor|channel):(\\\*)|(group|device|sensor)=([a-zA-Z0-9\s-_]+)**
 
