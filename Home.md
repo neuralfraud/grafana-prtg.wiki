@@ -8,4 +8,5 @@ I encourage anyone who is able to contribute to do so!
 
 [2. Installation](https://github.com/neuralfraud/grafana-prtg/wiki/Installation)
 
+[3. User guide](https://github.com/neuralfraud/grafana-prtg/wiki/User-Guide)
 
