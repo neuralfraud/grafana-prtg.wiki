@@ -1,6 +1,6 @@
 # Welcome to the grafana-prtg wiki!
 
 The Grafana-PRTG plugin is considered a work-in-progress. 
-[1. Overview]https://github.com/neuralfraud/grafana-prtg/wiki/Overview
+[1. Overview](https://github.com/neuralfraud/grafana-prtg/wiki/Overview)
 
 
