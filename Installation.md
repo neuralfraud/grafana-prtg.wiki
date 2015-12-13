@@ -6,6 +6,7 @@ You will need to configure PRTG to add an Access-Control-Allow-Origin HTTP heade
 **Step -1:** Add a String value named "**AccessControlAllowOriginHTTPHeader**" to the registry key **HKLM\Software\Wow6432Node\Paessler\PRTG Network Monitor\Server\Webserver**.
 
 ![](https://neuralfraud.github.io/CORS.png)
+
 **Step 0:** Restart the **PRTG Core Server** service.
 
 ### Install and Configure
