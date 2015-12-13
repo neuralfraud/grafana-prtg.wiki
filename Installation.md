@@ -1,5 +1,14 @@
 **Note:** This has only been tested with Grafana 2.5.0 and 2.6.0-beta1. I cannot guarantee it will work with older versions.
 
+### PRE-REQUISITE PREPARATION
+You will need to configure PRTG to add an Access-Control-Allow-Origin HTTP header. This can be done in two simple steps:
+
+**Step -1:** Add a String value named "**AccessControlAllowOriginHTTPHeader**" to the registry key **HKLM\Software\Wow6432Node\Paessler\PRTG Network Monitor\Server\Webserver**.
+
+![](https://neuralfraud.github.io/CORS.png)
+**Step 0:** Restart the **PRTG Core Server** service.
+
+### Install and Configure
 **Step 1:** Download the current release from the master branch.
 
 **Step 2:** Copy/move the _PRTG_ directory into your Grafana _public/app/plugins/datasource_ directory.
