@@ -2,7 +2,7 @@
 
 Templating works on a limited basis - you create one or more variables representing either Group, Device, Sensor or Channel using the following syntax:
 
-**(group|device|sensor|channel):(\\\*)|(group|device|sensor)=([a-zA-Z0-9\s-_]+)**
+**(group|device|sensor|channel):(\\*)|(group|device|sensor)=([a-zA-Z0-9\s-_]+)**
 
 **Example 1: Show all devices within a given group**
 
