@@ -20,7 +20,7 @@ You will need to configure PRTG to add an Access-Control-Allow-Origin HTTP heade
 
 **Step 5:** Provide information - choose a simple name, e.g., "PRTG" and provide the API URL and credentials. 
 
-**Note: The PRTG API is usually the url of the PRTG server with "/api" appended, e.g. http://myprtg.domain.com/api
+**Note:** The PRTG API is usually the url of the PRTG server with "/api" appended, e.g. http://myprtg.domain.com/api
 
 ![Config](https://neuralfraud.github.io/grafana-config-1.png)
 
