@@ -4,8 +4,9 @@ The Grafana-PRTG plugin is considered a work-in-progress. The documentation (thi
 
 I encourage anyone who is able to contribute to do so! 
 
-**IMPORTANT:** This does not work in firefox, or IE 11. I believe it is because of the XSLT. hopefully Paessler will fix the broken JSON data and I can abandon this kludge. Chrome and Edge work fine!
+**IMPORTANT:** Firefox support is available in the development branch! As of 1/20/2016 I am working to update the method by which the plugin fetches historic data so that I can abandon the kludgy XML/XSLT solution which should greatly improve performance. 
 
+Please be sure to check out the development branch for any new changes/improvements. They will be merged with the master once confirmed stable.
 
 [1. Overview](https://github.com/neuralfraud/grafana-prtg/wiki/Overview)
 
