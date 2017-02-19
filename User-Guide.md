@@ -16,4 +16,4 @@ Before you can use template variables, you have to update your metric queries to
 
 **Example Screenshot:**
 
-![](https://neuralfraud.github.io/grafana-template-anim.gif)
+![](http://neuralfraud.github.io/grafana-template-anim.gif)
