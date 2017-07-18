@@ -12,7 +12,7 @@ You will need to configure PRTG to add an Access-Control-Allow-Origin HTTP heade
 ### Install and Configure
 **Step 1:** Download the current release from the master branch.
 
-**Step 2:** Copy/move the _PRTG_ directory into your Grafana _public/app/plugins/datasource_ directory.
+**Step 2:** Copy/move the _jasonlashua-prtg-datasource_ directory into your Grafana _data/plugins_ directory.
 
 **Step 3:** Restart the Grafana server.
 
