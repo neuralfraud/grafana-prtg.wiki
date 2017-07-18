@@ -1,4 +1,4 @@
-**Note:** This has only been tested with Grafana 2.5.0 and 2.6.0-beta1. I cannot guarantee it will work with older versions.
+**Note:** This has only been tested with Grafana 4.4.1 and I cannot guarantee it will work with older versions. 
 
 ### PRE-REQUISITE PREPARATION
 You will need to configure PRTG to add an Access-Control-Allow-Origin HTTP header. This can be done in two simple steps:
