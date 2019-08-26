@@ -20,9 +20,9 @@ You will need to configure PRTG to add an Access-Control-Allow-Origin HTTP heade
 
 **Step 5:** Under *Edit Data Source*, Choose a simple name, e.g., "PRTG" and select "prtg" as the data source type. 
 
-**Note:** The PRTG API is usually the url of the PRTG server with "/api" appended, e.g. http://myprtg.domain.com/api
-
 **Step 5(b):** Under *HTTP Settings*, provide the API URL. Typically you should chose "proxy" as the access mode unless you specifically want the web browser to directly communicate with PRTG. 
+
+**Note:** The PRTG API is usually the url of the PRTG server with "/api" appended, e.g. http://myprtg.domain.com/api
 
 **Step 5(c):** Skip the *Http Auth* section. 
 
