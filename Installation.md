@@ -18,9 +18,15 @@ You will need to configure PRTG to add an Access-Control-Allow-Origin HTTP heade
 
 **Step 4:** Select the **Datasource** page and click the "**Add new**" button.
 
-**Step 5:** Provide information - choose a simple name, e.g., "PRTG" and provide the API URL and credentials. 
+**Step 5:** Under *Edit Data Source*, Choose a simple name, e.g., "PRTG" and select "prtg" as the data source type. 
 
 **Note:** The PRTG API is usually the url of the PRTG server with "/api" appended, e.g. http://myprtg.domain.com/api
+
+**Step 5(b):** Under *HTTP Settings*, provide the API URL. Typically you should chose "proxy" as the access mode unless you specifically want the web browser to directly communicate with PRTG. 
+
+**Step 5(c):** Skip the *Http Auth* section. 
+
+***Step 5(d):** Under *PRTG API Configuration*, provide the username for the account you will be accessing the API as. For the passhash, you will find this in the PRTG account page for that user. Providing the password will not work. This is barely more secure than nothing - insofar that it is at least a deterrent to the typical unmotivated user.
 
 ![Config](https://neuralfraud.github.io/grafana-config-1.png)
 
